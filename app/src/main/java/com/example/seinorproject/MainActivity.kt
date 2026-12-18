@@ -575,10 +575,13 @@ fun CalculatorLayout() {
                             "• Tap 'Use x/y/z' to plug a saved value into an input.\n" +
                             "• When you finish your equation press save to save it" +
                             "  to your history you can" +
-                            "  (tap any saved item to reuse its answer).\n" +
+                            " (tap any saved item to reuse its answer).\n" +
                             "• Tap the 3 lines (☰) to view a set of buttons\n" +
                             "•  the first one history will tell you how many entries are" +
                             "  in your history and when tapped will show your history\n" +
+                            " where you can search equations, tap the ☆ to pin up to" +
+                            " 6 favorites, and tap the ✕ to delete an entry/equation from" +
+                            " history\n"+
                             "•  the second one help will show the instructions again\n " +
                             "•  the third thing you see is another drop down menu that" +
                             "  will reveal 4 more buttons\n"+
